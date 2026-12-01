@@ -86,8 +86,8 @@ android {
                     "-DENABLE_GDBSTUB=OFF", // Disable GDB stub
                     "-DENABLE_LTO=ON",
                     "-DCMAKE_BUILD_TYPE=Release",
-                    "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -mcpu=cortex-a55 -mtune=cortex-a55 -fomit-frame-pointer -ffast-math -fno-stack-protector",
-                    "-DCMAKE_C_FLAGS_RELEASE=-O3 -mcpu=cortex-a55 -mtune=cortex-a55 -fomit-frame-pointer -ffast-math -fno-stack-protector"
+                    "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -march=armv8-a -mtune=cortex-a55 -fomit-frame-pointer -ffast-math -fno-stack-protector",
+                    "-DCMAKE_C_FLAGS_RELEASE=-O3 -march=armv8-a -mtune=cortex-a55 -fomit-frame-pointer -ffast-math -fno-stack-protector"
                 )
             }
         }
